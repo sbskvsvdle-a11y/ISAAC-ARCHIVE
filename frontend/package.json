@@ -1,0 +1,12 @@
+{
+  "name": "isaac-archive-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w"
+  },
+  "devDependencies": {
+    "typescript": "latest"
+  }
+}
