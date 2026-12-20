@@ -12,6 +12,8 @@ public class IsaacappApplication {
 	public static void main(String[] args) {
 		SpringApplication.run(IsaacappApplication.class, args);
 		log.info("Application started with arguments: {}", (Object[]) args);
+
+		System.out.println("Application started with arguments: " + String.join(", ", args));
 	}
 
 }

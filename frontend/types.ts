@@ -1,44 +1,42 @@
-export type ItemType = 'ACTIVE' | 'pASSIVE';
-export type SynergyType = 'Good' | 'BAD' | 'NEUTRAL' | 'OVERRIDE';
+export type itemType = 'ACTIVE' | 'PASSIVE';
+export type SynergyType = 'good' | 'baa' | 'Neutral' | 'OVERRIDE';
 
-export interface CharacterSummary {
-    characterid: number;
-    gameCharCode : string;
+export interface item {
+    character: number;
+    gameCharacter: string;
     nameKo: string;
     nameEn: string;
     isTainted: boolean;
 }
 
-export interface ItemPoolEntry{
-    poolName: string;
-    weight : number;
+export interface ItemPoolEntry {
+    pool: string;
+    weight: number;
 }
 
-export interface itemSYnergySummery{
-    synergyId : number;
+export interface ItemSynergySUmmary {
+    synergyId: number;
     targetItemId: number;
-    targetItemNameKo: string;
+    targetItemnameKo: string;
     synergyType: SynergyType;
     title?: string;
     description: string;
 }
 
-export interface ItemRecord {
-    itemId: number;
-    gameItemCode: number;
+export interface ItemSynergyDetail {
+    itemid: number;
+    gameItemcode: number;
     nameko: string;
     nameEn: string;
-    itemType: ItemType;
-    quality: number;
+    itemType: itemType;
+    quantity: number;
     chargeType?: string | null;
     maxCharges?: number | null;
-    nulockDesc?: string | null;
-    pickupQuotr?: string | null;
+    unlockDesc?: string | null;
+    pickupQuote?: string | null;
     description: string;
     iconUrl?: string | null;
-    tegs: string[];
+    tags: string[];
     pools: ItemPoolEntry[];
-    synergies: itemSYnergySummery[];
-
+    synergies: ItemSynergySUmmary[];
 }
-
