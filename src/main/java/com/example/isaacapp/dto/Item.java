@@ -15,7 +15,7 @@ import lombok.extern.log4j.Log4j2;
 @AllArgsConstructor
 @Table("ITEMS")
 public class Item {
-    
+
     @Id
     @Column("ITEM_ID")
     private long itemid;
@@ -34,8 +34,7 @@ public class Item {
 
     @Column("QUALITY")
     private Integer queality;
-    
+
     @Column("DESCRIPTION")
     private String description;
-    
 }

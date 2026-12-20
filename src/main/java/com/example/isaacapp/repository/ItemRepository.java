@@ -1,4 +1,8 @@
 package com.example.isaacapp.repository;
 
-public interface ItemRepository {
+import org.springframework.data.repository.CrudRepository;
+
+import com.example.isaacapp.dto.Item;
+
+public interface ItemRepository extends CrudRepository<Item, Long>{
 }
